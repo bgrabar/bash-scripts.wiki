@@ -2,5 +2,4 @@ bash-scripts wiki
 =================
 
 
-
-![cow](https://github.com/bgrabar/bash-scripts/assets/2104449/7eade4b2-1a7f-46b9-be86-085f04a6bf00)
+.. image:: https://github.com/bgrabar/bash-scripts/assets/2104449/7eade4b2-1a7f-46b9-be86-085f04a6bf00
